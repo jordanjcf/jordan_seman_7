@@ -1,0 +1,7 @@
+Crea una pagina web utilizando Bootstrap 5.3 y aplica el Responsive a tu pagina para que pueda ser visualizado en celular,
+tablets, laptops, etc.
+Ademas de ser posible, personaliza el framework si es necesario (el tema de la pagina es libre)
+
+Para tener un orden, tu proyecto deberá estar en un nuevo repositorio. Además de crear un readme explicando
+el uso de las propiedades que has utilizado en tu pagina web,
+como adicional a esto en el propio readme adjuntar captura de pantalla de la pagina.
